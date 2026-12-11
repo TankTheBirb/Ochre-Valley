@@ -403,9 +403,10 @@
 	overlay_icon = 'icons/mob/actions/xylixmiracles.dmi'
 	overlay_state = "revive"
 	debuff_type = /datum/status_effect/debuff/random_revival
-	alt_required_items = list(
-		/obj/item/clothing/neck/roguetown/psicross/wood = 1
-	)
+	required_items = list(/obj/item/card_hand) //OV edit start - require a saner item than a psydonic cross
+	//alt_required_items = list(
+	//	/obj/item/clothing/neck/roguetown/psicross/wood = 1
+	//) OV edit end
 
 /datum/status_effect/debuff/random_revival
 	id = "random_revival_debuff"
